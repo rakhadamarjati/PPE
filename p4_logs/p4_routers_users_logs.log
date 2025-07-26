@@ -1,0 +1,25 @@
+2025-07-24 19:40:21,961:INFO:User 'user1' created successfully.
+2025-07-25 00:12:25,490:INFO:All user data written successfully to HTML file, total 1 users found.
+2025-07-25 00:13:20,367:INFO:User 'user2' created successfully.
+2025-07-25 00:14:45,935:INFO:User 'user1' has not done any fine-tuning runs yet.
+2025-07-25 00:14:45,966:INFO:Details of user 'user1' retrieved and written successfully to HTML file.
+2025-07-25 00:36:00,819:INFO:User 'user1@abc.com' updated successfully.
+2025-07-25 00:37:39,999:INFO:User 'user3@abc.com' updated successfully.
+2025-07-25 01:13:23,852:ERROR:Cannot delete logged in user 'user1@abc.com'.
+2025-07-25 01:13:35,876:INFO:User 'user2@abc.com' has been deleted successfully.
+2025-07-26 12:58:04,853:INFO:User 'user2' created successfully.
+2025-07-26 12:58:17,119:INFO:All user data written successfully to HTML file, total 2 users found.
+2025-07-26 13:01:40,026:INFO:User 'user1' has done 1 fine-tuning runs.
+2025-07-26 13:01:40,048:INFO:Details of user 'user1' retrieved and written successfully to HTML file.
+2025-07-26 13:47:08,249:INFO:User 'user3' created successfully.
+2025-07-26 13:47:12,723:INFO:All user data written successfully to HTML file, total 3 users found.
+2025-07-26 13:48:06,788:INFO:User 'user3' has not done any fine-tuning runs yet.
+2025-07-26 13:48:06,803:INFO:Details of user 'user3' retrieved and written successfully to HTML file.
+2025-07-26 13:54:42,022:INFO:User 'user3@abc.com' updated successfully.
+2025-07-26 13:54:59,706:INFO:All user data written successfully to HTML file, total 3 users found.
+2025-07-26 13:55:36,720:INFO:User 'user4@abc.com' has been deleted successfully.
+2025-07-26 13:55:43,659:INFO:All user data written successfully to HTML file, total 2 users found.
+2025-07-26 13:56:01,255:INFO:User 'user2@abc.com' has been deleted successfully.
+2025-07-26 13:56:07,579:INFO:All user data written successfully to HTML file, total 1 users found.
+2025-07-26 13:56:34,524:INFO:User 'user1' has done 1 fine-tuning runs.
+2025-07-26 13:56:34,530:INFO:Details of user 'user1' retrieved and written successfully to HTML file.

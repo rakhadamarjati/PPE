@@ -1,0 +1,6 @@
+paths:
+  "p4_logs_dir": "p4_logs"
+  "p4_train_files_list": "p4_datasets/sh17/train_files.txt"
+  "p4_val_files_list": "p4_datasets/sh17/val_files.txt"
+  "p4_dataset_config": "p4_datasets/sh17/dataset_config.yaml"
+  "p4_fine_tuning_results_dir": "p4_fine_tuning_results"

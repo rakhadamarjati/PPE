@@ -1,0 +1,173 @@
+2025-07-24 14:27:17,228:INFO:Valid logger object received, pipeline execution in process.
+2025-07-24 14:29:13,695:INFO:Valid logger object received, pipeline execution in process.
+2025-07-24 14:30:29,288:INFO:Valid logger object received, pipeline execution in process.
+2025-07-24 19:38:52,557:INFO:Valid logger object received, pipeline execution in process.
+2025-07-24 19:43:53,054:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-24 19:43:53,054:INFO:'train_files_paths.txt' already exists.
+2025-07-24 19:43:53,054:INFO:'val_files_paths.txt' already exists.
+2025-07-24 20:10:22,627:ERROR:Error occurred while file-tuning:
+Caught AttributeError in DataLoader worker process 10.
+Original Traceback (most recent call last):
+  File "C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_venv\Lib\site-packages\torch\utils\data\_utils\worker.py", line 351, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_venv\Lib\site-packages\ultralytics\data\base.py", line 379, in __getitem__
+    return self.transforms(self.get_image_and_label(index))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_venv\Lib\site-packages\ultralytics\data\base.py", line 393, in get_image_and_label
+    label["img"], label["ori_shape"], label["resized_shape"] = self.load_image(index)
+                                                               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_venv\Lib\site-packages\ultralytics\data\base.py", line 236, in load_image
+    im = imread(f, flags=self.cv2_flag)  # BGR
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_venv\Lib\site-packages\ultralytics\utils\patches.py", line 42, in imread
+    return im[..., None] if im.ndim == 2 else im  # Always ensure 3 dimensions
+                            ^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'ndim'
+
+2025-07-24 20:25:02,871:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-24 20:25:02,871:INFO:'train_files_paths.txt' already exists.
+2025-07-24 20:25:02,871:INFO:'val_files_paths.txt' already exists.
+2025-07-24 22:31:49,621:INFO:'yolov10n.pt' successfully fine-tuned. Training parameters:
+{'data': 'p4_datasets/dataset_config.yaml',
+ 'device': 'cuda',
+ 'epochs': 5,
+ 'imgsz': 640,
+ 'name': 'yolov10n_1',
+ 'patience': 5,
+ 'project': 'p4_fine_tuning_results'}
+2025-07-24 22:31:49,669:INFO:Plots of fine-tuning results converted to Base64 string.
+2025-07-24 22:31:49,731:INFO:Results of fine-tuning run 'yolov10n_1' written successfully to HTML file.
+2025-07-24 22:31:49,760:INFO:Fine-tuning run 'yolov10n_1' completed successfully.
+2025-07-24 23:45:54,132:ERROR:Run 'yolov8n_1' not found.
+2025-07-24 23:47:13,228:INFO:PPE detection run successfully completed.
+2025-07-24 23:47:13,229:INFO:PPE detection pipeline successfully executed.
+2025-07-24 23:47:52,182:INFO:All fine-tuning run details written successfully to HTML file.
+2025-07-24 23:57:50,206:INFO:Valid logger object received, pipeline execution in process.
+2025-07-24 23:58:36,883:INFO:Run 'yolov10n_1' deleted successfully.
+2025-07-25 00:11:43,173:INFO:Valid logger object received, pipeline execution in process.
+2025-07-25 00:52:23,100:INFO:Valid logger object received, pipeline execution in process.
+2025-07-25 00:54:16,600:INFO:Valid logger object received, pipeline execution in process.
+2025-07-25 01:12:32,646:INFO:Valid logger object received, pipeline execution in process.
+2025-07-25 01:19:14,555:INFO:Valid logger object received, pipeline execution in process.
+2025-07-25 01:28:47,130:INFO:PPE detection run successfully completed.
+2025-07-25 01:28:47,130:INFO:PPE detection pipeline successfully executed.
+2025-07-26 12:00:55,799:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 12:11:43,913:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 12:18:34,377:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 12:20:19,481:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-26 12:20:19,481:INFO:'train_files_paths.txt' already exists.
+2025-07-26 12:20:19,483:INFO:'val_files_paths.txt' already exists.
+2025-07-26 12:49:05,030:INFO:'yolov8n.pt' successfully fine-tuned. Training parameters:
+{'data': 'p4_datasets/dataset_config.yaml',
+ 'device': 'cuda',
+ 'epochs': 5,
+ 'imgsz': 640,
+ 'name': 'yolov8n_2',
+ 'patience': 5,
+ 'project': 'p4_fine_tuning_results'}
+2025-07-26 12:49:05,080:INFO:Plots of fine-tuning results converted to Base64 string.
+2025-07-26 12:49:05,146:INFO:Results of fine-tuning run 'yolov8n_2' written successfully to HTML file.
+2025-07-26 12:49:05,191:INFO:Fine-tuning run 'yolov8n_2' completed successfully.
+2025-07-26 12:53:00,214:INFO:PPE detection run successfully completed.
+2025-07-26 12:53:00,214:INFO:PPE detection pipeline successfully executed.
+2025-07-26 12:56:18,504:INFO:All fine-tuning run details written successfully to HTML file.
+2025-07-26 12:57:13,207:INFO:Run 'yolov8n_2' deleted successfully.
+2025-07-26 12:59:50,293:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:01:25,228:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:23:08,803:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:23:36,474:INFO:All fine-tuning run details written successfully to HTML file.
+2025-07-26 13:25:35,491:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:32:12,974:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:38:37,844:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:40:15,893:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:44:06,047:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:46:02,610:INFO:PPE detection run successfully completed.
+2025-07-26 13:46:02,610:INFO:PPE detection pipeline successfully executed.
+2025-07-26 13:46:12,558:INFO:All fine-tuning run details written successfully to HTML file.
+2025-07-26 13:53:27,181:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 13:58:22,096:INFO:All fine-tuning run details written successfully to HTML file.
+2025-07-26 14:07:53,669:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:08:36,740:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:15:24,649:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:16:04,048:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:16:43,573:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:18:58,066:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:19:54,349:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:20:23,103:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:22:10,461:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:25:03,204:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:25:20,464:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:53:57,740:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 14:55:09,836:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-26 14:55:09,836:INFO:'train_files_paths.txt' already exists.
+2025-07-26 14:55:09,836:INFO:'val_files_paths.txt' already exists.
+2025-07-26 14:55:12,365:ERROR:Error occurred while file-tuning:
+Dataset 'p4_datasets/sh17/dataset_config.yaml' error  Dataset 'p4_datasets/sh17/dataset_config.yaml' images not found, missing path 'C:\Users\User\Documents\ml_projects\datasets\p4_ppe_detection\p4_datasets\sh17\val_files_paths.txt'
+Note dataset download directory is 'C:\Users\User\Documents\ml_projects\datasets'. You can update this in 'C:\Users\User\AppData\Roaming\Ultralytics\settings.json'
+2025-07-26 15:16:58,822:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 15:18:39,985:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-26 15:18:39,985:INFO:'train_files_paths.txt' already exists.
+2025-07-26 15:18:39,985:INFO:'val_files_paths.txt' already exists.
+2025-07-26 15:18:43,526:ERROR:Error occurred while file-tuning:
+No valid images found in p4_datasets\labels.cache. Images with incorrectly formatted labels are ignored. See https://docs.ultralytics.com/datasets for dataset formatting guidance.
+2025-07-26 15:30:33,756:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-26 15:30:33,821:INFO:
+'train_files_paths.txt' created successfully.
+2025-07-26 15:30:33,832:INFO:
+'val_files_paths.txt' created successfully.
+2025-07-26 15:30:34,305:ERROR:Error occurred while file-tuning:
+Dataset 'p4_datasets/sh17/dataset_config.yaml' error  Dataset 'p4_datasets/sh17/dataset_config.yaml' images not found, missing path 'C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_datasets\sh17\val_files_paths.txt'
+Note dataset download directory is 'C:\Users\User\Documents\ml_projects\datasets'. You can update this in 'C:\Users\User\AppData\Roaming\Ultralytics\settings.json'
+2025-07-26 15:35:00,266:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 15:35:14,781:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-26 15:35:14,794:INFO:
+'train_files_paths.txt' created successfully.
+2025-07-26 15:35:14,798:INFO:
+'val_files_paths.txt' created successfully.
+2025-07-26 15:35:17,020:ERROR:Error occurred while file-tuning:
+Dataset 'p4_datasets/sh17/dataset_config.yaml' error  Dataset 'p4_datasets/sh17/dataset_config.yaml' images not found, missing path 'C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_datasets\sh17\val_files_paths.txt'
+Note dataset download directory is 'C:\Users\User\Documents\ml_projects\datasets'. You can update this in 'C:\Users\User\AppData\Roaming\Ultralytics\settings.json'
+2025-07-26 15:43:34,405:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 15:43:47,896:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-26 15:43:47,907:INFO:
+'train_files_paths.txt' created successfully.
+2025-07-26 15:43:47,911:INFO:
+'val_files_paths.txt' created successfully.
+2025-07-26 15:43:50,075:ERROR:Error occurred while file-tuning:
+Dataset 'p4_datasets/sh17/dataset_config.yaml' error  Dataset 'p4_datasets/sh17/dataset_config.yaml' images not found, missing path 'C:\Users\User\Documents\ml_projects\p4_ppe_detection\p4_datasets\sh17\val_files_paths.txt'
+Note dataset download directory is 'C:\Users\User\Documents\ml_projects\datasets'. You can update this in 'C:\Users\User\AppData\Roaming\Ultralytics\settings.json'
+2025-07-26 15:46:49,127:INFO:Valid logger object received, pipeline execution in process.
+2025-07-26 15:47:06,941:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-26 15:47:06,948:INFO:
+'train_files_paths.txt' created successfully.
+2025-07-26 15:47:06,951:INFO:
+'val_files_paths.txt' created successfully.
+2025-07-26 16:16:22,131:INFO:'yolov8n.pt' successfully fine-tuned. Training parameters:
+{'data': 'p4_datasets/sh17/dataset_config.yaml',
+ 'device': 'cuda',
+ 'epochs': 5,
+ 'imgsz': 640,
+ 'name': 'yolov8n_2',
+ 'patience': 5,
+ 'project': 'p4_fine_tuning_results'}
+2025-07-26 17:17:04,194:INFO:Unique parameters received for fine-tuning, commencing run...
+2025-07-26 17:17:04,194:INFO:'train_files_paths.txt' already exists.
+2025-07-26 17:17:04,194:INFO:'val_files_paths.txt' already exists.
+2025-07-26 17:46:41,641:INFO:'yolov8n.pt' successfully fine-tuned. Training parameters:
+{'data': 'p4_datasets/sh17/dataset_config.yaml',
+ 'device': 'cuda',
+ 'epochs': 5,
+ 'imgsz': 640,
+ 'name': 'yolov8n_2',
+ 'patience': 5,
+ 'project': 'p4_fine_tuning_results'}
+2025-07-26 17:46:41,729:INFO:Plots of fine-tuning results converted to Base64 string.
+2025-07-26 17:46:41,839:INFO:Results of fine-tuning run 'yolov8n_2' written successfully to HTML file.
+2025-07-26 17:46:41,885:INFO:Fine-tuning run 'yolov8n_2' completed successfully.

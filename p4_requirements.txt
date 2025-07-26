@@ -1,0 +1,14 @@
+opencv-contrib-python
+ultralytics
+torch --index-url https://download.pytorch.org/whl/cu121
+torchvision --index-url https://download.pytorch.org/whl/cu121
+torchaudio --index-url https://download.pytorch.org/whl/cu121
+fastapi
+sqlalchemy
+psycopg2-binary
+uvicorn
+passlib
+python-multipart
+bcrypt
+python-jose
+streamlit

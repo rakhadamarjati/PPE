@@ -1,0 +1,3 @@
+paths:
+  "p4_jinja_templates_dir": "p4_api/p4_jinja_templates"
+  "p4_html_files_dir": "p4_api/p4_html_files"

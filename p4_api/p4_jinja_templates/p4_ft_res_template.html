@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Fine-tuning Results</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                text-align: center;
+                margin: 20px;
+            }
+            h1, h2 {
+                color: #333;
+            }
+            table {
+                margin: 20px auto;
+                border-collapse: collapse;
+                width: 80%;
+                max-width: 800px;
+            }
+            th, td {
+                border: 1px solid #ddd;
+                padding: 8px;
+                text-align: left;
+            }
+            th {
+                background-color: #f2f2f2;
+                color: #555;
+            }
+            img {
+                max-width: 100%;
+                height: auto;
+                margin: 20px 0;
+            }
+            .custom-hr {
+                width: 60%;
+                height: 4px;
+                background-color: #333;
+                border: none;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Fine-tuning Results</h1>
+
+        <hr class="custom-hr">
+
+        <h2>Run Details</h2>
+        {{ run_details|safe }}
+
+        <hr class="custom-hr">
+
+        <h2>Confusion Matrix</h2>
+        <img src="data:image/png;base64,{{ conf_mat }}" alt="Failed to load Confusion Matrix">
+
+        <hr class="custom-hr">
+
+        <h2>Precision-Recall Plot</h2>
+        <img src="data:image/png;base64,{{ pr_plot }}" alt="Failed to load Precision-Recall plot">
+
+        <hr class="custom-hr">
+
+        <h2>Results</h2>
+        <img src="data:image/png;base64,{{ results_plot }}" alt="Failed to load Results plot">
+
+    </body>
+</html>

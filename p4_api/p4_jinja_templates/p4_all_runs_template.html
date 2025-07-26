@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>All Fine-tuning Runs</title>
+        <style>
+            body {
+                text-align: center;
+            }
+            table {
+                margin: 0 auto;
+                border-collapse: collapse;
+            }
+            th, td {
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Table of Fine-tuning Runs</h1>
+        {{ all_runs_html|safe }}
+    </body>
+</html>

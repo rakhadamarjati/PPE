@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>User Details</title>
+        <style>
+            body {
+                text-align: center;
+            }
+            table {
+                margin: 0 auto;
+                border-collapse: collapse;
+            }
+            th, td {
+                padding: 10px;
+            }
+            .custom-hr {
+                width: 60%;
+                height: 4px;
+                background-color: #333;
+                border: none;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>User Details</h1>
+
+        <hr class="custom-hr">
+
+        <h2 style="margin-top: 20px">Basic Details</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Username</th>
+                    <th>User E-mail</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>{{ username|safe }}</td>
+                    <td>{{ user_email|safe }}</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr class="custom-hr">
+
+        <h2 style="margin-top: 20px">Fine-tuning Run Details</h2>
+        {{ user_runs_html|safe }}
+    </body>
+</html>
