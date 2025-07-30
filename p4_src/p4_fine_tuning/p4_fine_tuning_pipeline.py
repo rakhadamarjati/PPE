@@ -104,13 +104,13 @@ class YOLOFineTuning:
                     break
                 
                 frame = cv.flip(src=frame, flipCode=1)
-                detection_results = yolo_model(frame) # Detects any PPE in the frame passed, returns an object containing results.
+                detection_results = yolo_model(frame) # Detects any PPE in the frame passed, returns a list of Detection objects.
                 annotated_frame = detection_results[0].plot() # Returns a copy of the frame with annotations over the detected PPE.
                 # Annotations include class labels, bounding boxes, and confidence score (for a detection-only model).
 
                 cv.imshow("PPE Detection", annotated_frame)
 
-                if cv.waitKey(20) & 0xFF == ord('q'):
+                if cv.waitKey(20) & 0xFF == ord('q'): # Masking the higher bits of the ASCII value returned by waitKey(), keeping only the lower 8 bits.
                     break
             
             capture.release()
