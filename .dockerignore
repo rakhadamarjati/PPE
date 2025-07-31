@@ -1,0 +1,24 @@
+# Virtual environments and possible compiled files.
+p4_venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets directory.
+p4_datasets/sh17
+
+# Git-related files.
+.git/
+.gitignore
+
+# Docker related files.
+.dockerignore
+Dockerfile.fastapi
+Dockerfile.streamlit
+docker-compose.yml
+
+# OS related files.
+.DS_Store
+Thumbs.db

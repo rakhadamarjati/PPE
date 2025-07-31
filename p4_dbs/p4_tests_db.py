@@ -3,8 +3,9 @@ from sqlalchemy.orm import sessionmaker, Session, relationship
 from sqlalchemy.ext.declarative import declarative_base
 from contextlib import contextmanager
 from typing import Generator
+import os
 
-PPED_TEST_DB_URL = "postgresql://postgres:JR_11065250@localhost:5432/p4_pped_test"
+PPED_TEST_DB_URL = os.getenv("TEST_DB_URL")
 
 engine = create_engine(PPED_TEST_DB_URL)
 pped_test_db_sessions = sessionmaker(bind=engine, autoflush=False, autocommit=False)

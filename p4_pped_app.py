@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-PPED_API_URL = "http://localhost:8000"
+PPED_API_URL = "http://backend:8000"
 
 st.set_page_config(page_title="PPE Detection Dashboard", layout="wide", page_icon="⛑️" )
 
@@ -128,7 +128,7 @@ def make_user():
             "password": password
         }
 
-        response = requests.post(url=f"{PPED_API_URL}/make_user", json=payload, headers=headers)
+        response = requests.post(url=f"{PPED_API_URL}/make_user", json=payload)
         if response.status_code == 201:
             st.success(response.json()["confirmation"])
         
@@ -212,6 +212,9 @@ st.title("PPE Detection System")
 st.header("🔐 User Login")
 user_login()
 
+st.header("👤 Create a User", divider="blue")
+make_user()
+
 st.markdown(
         body="<hr style='border: 4px dashed yellow; margin-left: auto; margin-right: auto; width: 100%;'>",
         unsafe_allow_html=True
@@ -238,9 +241,6 @@ if st.session_state["access_token"]:
         body="<hr style='border: 4px dashed limegreen; margin-left: auto; margin-right: auto; width: 100%;'>",
         unsafe_allow_html=True
     )
-
-    st.header("👤 Create a User", divider="blue")
-    make_user()
 
     st.header("👥 All Users", divider="green")    
     all_users()

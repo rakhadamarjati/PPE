@@ -1,0 +1,2 @@
+CREATE DATABASE p4_pped;
+CREATE DATABASE p4_pped_test;

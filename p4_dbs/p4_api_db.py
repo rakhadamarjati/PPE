@@ -2,8 +2,9 @@ from sqlalchemy import create_engine, Column, String, Integer, ForeignKey
 from sqlalchemy.orm import sessionmaker, Session, relationship
 from sqlalchemy.ext.declarative import declarative_base
 from typing import Generator
+import os
 
-PPED_DB_URL = "postgresql://postgres:JR_11065250@localhost:5432/p4_pped"
+PPED_DB_URL = os.getenv("PPED_DB_URL")
 
 engine = create_engine(PPED_DB_URL)
 pped_db_sessions = sessionmaker(bind=engine, autoflush=False, autocommit=False)
