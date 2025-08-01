@@ -171,3 +171,5 @@ Note dataset download directory is 'C:\Users\User\Documents\ml_projects\datasets
 2025-07-26 17:46:41,729:INFO:Plots of fine-tuning results converted to Base64 string.
 2025-07-26 17:46:41,839:INFO:Results of fine-tuning run 'yolov8n_2' written successfully to HTML file.
 2025-07-26 17:46:41,885:INFO:Fine-tuning run 'yolov8n_2' completed successfully.
+2025-08-01 12:40:38,561:INFO:Valid logger object received, pipeline execution in process.
+2025-08-01 12:41:02,678:INFO:Valid logger object received, pipeline execution in process.
